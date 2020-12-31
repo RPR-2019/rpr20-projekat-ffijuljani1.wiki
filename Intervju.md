@@ -97,3 +97,5 @@ Odgovori:
 22. Aplikacija je namijenjena za jednu kompaniju.
 
 23. Aplikacija ne treba da zna o drugim servisima. Treba samo da zna gdje se ona nalazi. 
+
+Tarik Sijerčić
